@@ -1,17 +1,19 @@
 <div align="center">
 
-<!-- Futuristic Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f172a,100:0284c7&height=240&section=header&text=NEXUS%20BRIEF%20AI&fontSize=60&fontColor=38bdf8&animation=fadeIn&fontAlignY=38&desc=Real-Time%20News%20Intelligence%20%26%20Autonomous%20Briefing%20Agent&descAlignY=58&descSize=18&descColor=94a3b8" alt="Nexus Brief AI Banner" width="100%"/>
+<!-- Dynamic Futuristic Typing SVG Banner (Zero External Image Files Needed) -->
+<a href="#-executive-overview">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&height=70&lines=REAL-TIME+NEWS+INTELLIGENCE+AGENT;AUTONOMOUS+MULTI-SOURCE+AI+SYNTHESIS;LANGGRAPH+%E2%80%A2+BERTOPIC+%E2%80%A2+SBERT+%E2%80%A2+NLI" alt="Real-Time News Intelligence Briefing Agent" />
+</a>
 
-<!-- Tech Stack & Status Badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Architecture-Agentic%20AI%20%7C%20LangGraph-0284c7?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Frontend-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/NLP-BERTopic%20%7C%20SBERT-f59e0b?style=for-the-badge&logo=huggingface&logoColor=white" alt="NLP"/>
-  <img src="https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/>
-</p>
+<br/>
+
+![Architecture](https://img.shields.io/badge/ARCHITECTURE-AGENTIC_AI_%7C_LANGGRAPH-0EA5E9?style=for-the-badge&logo=langchain&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Backend](https://img.shields.io/badge/BACKEND-FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Frontend](https://img.shields.io/badge/FRONTEND-STREAMLIT-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+<br/>
+![NLP](https://img.shields.io/badge/NLP-BERTOPIC_%7C_SBERT-F59E0B?style=for-the-badge&logo=huggingface&logoColor=white)
+![Database](https://img.shields.io/badge/DATABASE-MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 <p align="center">
   <strong>Autonomous Multi-Source Synthesis • Semantic Deduplication • Cross-Publisher Contradiction Detection</strong>
@@ -101,6 +103,7 @@ graph TD
 ## 🧮 Core Intelligence & Algorithms
 
 ### 1. Personalized Relevance Scoring Model
+
 Articles are ranked dynamically against a user's interest profile using a weighted linear combination of semantic, lexical, and topical alignment:
 
 $$R = 0.50S + 0.30K + 0.20T$$
@@ -110,7 +113,9 @@ $$R = 0.50S + 0.30K + 0.20T$$
 * **$T$ (Topic Relevance Score):** Alignment weight between the article's assigned BERTopic cluster and user-selected domains.
 
 ### 2. Contradiction & Claim Verification Pipeline
+
 To prevent single-source hallucination or blind spots, related articles covering the same event undergo cross-source verification:
+
 1. **Claim Extraction:** An LLM isolates factual assertions from each publisher's report.
 2. **Pairwise NLI Classification:** A pretrained Hugging Face NLI transformer evaluates claim pairs across publishers into three states:
    * `ENTAILMENT` — Publishers corroborate the exact same fact.
@@ -142,7 +147,7 @@ To prevent single-source hallucination or blind spots, related articles covering
 The ingestion engine monitors a balanced cross-section of global journalism (plus optional NewsAPI/GDELT discovery):
 
 | # | Publisher | Protocol | Primary Domain | # | Publisher | Protocol | Primary Domain |
-| :-: | :--- | :--- | :--- | :-: | :--- | :--- | :--- |
+| :---: | :--- | :---: | :--- | :---: | :--- | :---: | :--- |
 | **01** | **BBC News** | RSS | General / Global | **06** | **NPR** | RSS | General / Policy |
 | **02** | **The Guardian** | RSS / API | International | **07** | **Deutsche Welle** | RSS | European / Global |
 | **03** | **New York Times** | RSS / API | General / Finance | **08** | **The Verge** | RSS | Consumer Tech |
@@ -156,18 +161,21 @@ The ingestion engine monitors a balanced cross-section of global journalism (plu
 ## 🚀 Installation & Setup
 
 ### Prerequisites
+
 * **Python:** `3.10` or higher
 * **Hardware:** Minimum 8 GB RAM (16 GB recommended for local transformer/BERTopic inference)
 * **Database:** Local or Atlas MongoDB instance
 * **API Keys:** Gemini API Key (or OpenAI API Key) + SMTP credentials for email briefings
 
 ### 1. Clone the Repository
+
 ```bash
 git clone https://github.com/your-username/realtime-news-intelligence-agent.git
 cd realtime-news-intelligence-agent
 ```
 
 ### 2. Initialize Virtual Environment & Dependencies
+
 ```bash
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
@@ -177,7 +185,9 @@ python -m spacy download en_core_web_sm
 ```
 
 ### 3. Configure Environment Variables
+
 Create a `.env` file in the project root:
+
 ```env
 # LLM Configuration
 LLM_PROVIDER=gemini
@@ -200,6 +210,7 @@ BRIEFING_SCHEDULE_CRON="0 7 * * *"
 ```
 
 ### 4. Launch the Platform
+
 Start the **FastAPI** backend service and the **Streamlit** command center in separate terminals:
 
 ```bash
@@ -209,6 +220,7 @@ uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload
 # Terminal 2: Launch Streamlit Intelligence Dashboard
 streamlit run frontend/app.py
 ```
+
 Access the dashboard at `http://localhost:8501` and API documentation at `http://localhost:8000/docs`.
 
 ---
@@ -226,7 +238,7 @@ Access the dashboard at `http://localhost:8501` and API documentation at `http:/
 ## 🎯 Evaluation Benchmarks & Acceptance Targets
 
 | Pipeline Module | Primary Metric | Target Threshold |
-| :--- | :--- | :--- |
+| :--- | :--- | :---: |
 | **Source Ingestion** | Active Publisher Feeds | $\ge 10$ distinct publishers |
 | **Semantic Deduplication** | Precision | $\ge 90\%$ |
 | **Topic Clustering** | Silhouette Score | $\ge 0.50$ |
@@ -261,9 +273,3 @@ Access the dashboard at `http://localhost:8501` and API documentation at `http:/
 3. **BERT:** Devlin, J., et al. (2019). *BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding*. NAACL-HLT.
 4. **TextRank:** Mihalcea, R., & Tarau, P. (2004). *TextRank: Bringing Order into Text*. EMNLP.
 5. **MIND Dataset:** Wu, F., et al. (2020). *MIND: A Large-scale Dataset for News Recommendation*. ACL.
-
----
-
-<div align="center">
-  <sub>Built with LangGraph, Transformers & Generative AI • Transforming Information Overload into Actionable Intelligence</sub>
-</div>
