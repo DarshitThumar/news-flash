@@ -1,0 +1,21 @@
+claim_a,claim_b,label
+"The Atlas report was published on Monday.","The Atlas report came out Monday.",entailment
+"The Atlas report was published on Monday.","The Atlas report was not published on Monday.",contradiction
+"The Atlas report was published on Monday.","The report contains five chapters.",neutral
+"The North bridge is closed to traffic.","Drivers can cross the North bridge today.",contradiction
+"The North bridge is closed to traffic.","The North bridge cannot be used by cars.",entailment
+"The North bridge is closed to traffic.","A train service is delayed nearby.",neutral
+"The fictional town of Elm Bay has two libraries.","Elm Bay has exactly two public libraries.",entailment
+"The fictional town of Elm Bay has two libraries.","Elm Bay has three libraries.",contradiction
+"The fictional town of Elm Bay has two libraries.","Elm Bay's mayor is named Lee.",neutral
+"The sample energy plan targets lower electricity use.","The sample plan aims to reduce power consumption.",entailment
+"The sample station opens at six in the morning.","The sample station opens at 6 AM.",entailment
+"The sample station opens at six in the morning.","The sample station first opens at 8 AM.",contradiction
+"The sample station opens at six in the morning.","The station has a cafe.",neutral
+"The fictional archive stores forty records.","The archive contains 40 records.",entailment
+"The fictional archive stores forty records.","The archive contains 41 records.",contradiction
+"The fictional archive stores forty records.","The records are digitized.",neutral
+"The example plan has three stages.","The example plan has 3 steps.",entailment
+"The example plan has three stages.","The example plan has only two stages.",contradiction
+"The example plan has three stages.","The council approved the plan.",neutral
+"The fictional station's solar panels provide 40 percent of its power.","The station gets two-fifths of its power from solar panels.",entailment
