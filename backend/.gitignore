@@ -123,6 +123,12 @@ celerybeat.pid
 # SageMath parsed files
 *.sage.py
 
+# Ignore all JSON files
+*.json
+
+# Ignore all CSV files
+*.csv
+
 # Environments
 .env
 .venv
@@ -131,6 +137,9 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+
+# Allow example environment file
+!.env.example
 
 # Spyder project settings
 .spyderproject
@@ -172,5 +181,14 @@ poetry.toml
 
 # LSP config files
 pyrightconfig.json
+
+# Make some of my changes...
+
+# Generated JSON and CSV data
+data/raw/
+data/normalized/
+data/processed/
+data/*.json
+data/*.csv
 
 # End of https://www.toptal.com/developers/gitignore/api/python

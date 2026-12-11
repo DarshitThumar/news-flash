@@ -1,0 +1,86 @@
+# Schema rules and bounds contract
+
+dataset_info:
+  name: "news_articles"
+  version: "1.0.0"
+  description: "Schema contract for news article data extracted from PostgreSQL"
+
+expected_columns:
+
+  article_id:
+    type: "string"
+    nullable: "false"
+    unique: true
+    description: "Unique identifier for each news article"
+
+  title:
+    type: "string"
+    nullable: "false"
+    unique: false
+    description: "Title or headline of the news article"
+
+  description:
+    type: "string"
+    nullable: "true"
+    unique: false
+    description: "Short description or summary of the news article"
+
+  content:
+    type: "string"
+    nullable: "true"
+    unique: false
+    description: "Full or partial textual content of the news article"
+
+  url:
+    type: "string"
+    nullable: "false"
+    unique: true
+    description: "Unique URL of the original news article"
+
+  image_url:
+    type: "string"
+    nullable: "true"
+    unique: false
+    description: "URL of the news article's featured image"
+
+  published_at:
+    type: "datetime"
+    nullable: "true"
+    unique: false
+    description: "Date and time when the news article was published"
+
+  source:
+    type: "string"
+    nullable: "true"
+    unique: false
+    description: "Name of the news publisher or source"
+
+  source_url:
+    type: "string"
+    nullable: "true"
+    unique: false
+    description: "Official website URL of the news publisher"
+
+  keyword:
+    type: "string"
+    nullable: "true"
+    unique: false
+    description: "Search keyword used to collect the news article"
+
+  collected_at:
+    type: "datetime"
+    nullable: "false"
+    unique: false
+    description: "Date and time when the news article was collected"
+
+  language:
+    type: "string"
+    nullable: "true"
+    unique: false
+    description: "Language code of the news article"
+
+  country:
+    type: "string"
+    nullable: "true"
+    unique: false
+    description: "Country code associated with the news article"
